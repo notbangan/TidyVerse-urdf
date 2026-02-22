@@ -240,7 +240,7 @@
   <!-- Attach robotiq base to Franka last link -->
   <joint name="panda_link7_to_robotiq_85_base" type="fixed">
     <!-- Adjust this transform if the pose is off -->
-    <origin xyz="0 0 0.3" rpy="0 -1.570796327 0"/>
+    <origin xyz="0 0 0.3" rpy="0 -1.570796327 -0.78539816339"/>
     <parent link="panda_link7"/>
     <child link="robotiq_85_base_link"/>
   </joint>
